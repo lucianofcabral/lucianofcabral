@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Luciano Federico Cabral
 
-<!--
-**lucianofcabral/lucianofcabral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 📊 Data Analyst | Rosario, Argentina
 
-Here are some ideas to get you started:
+**7 años transformando datos en valor de negocio** en el sector seguros. Fundé el departamento de análisis de datos en SEGUROMETAL CSL y desarrollo soluciones que impactan decisiones estratégicas.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔧 Tech Stack
+
+```python
+skills = {
+    "programming": ["Python", "SQL"],
+    "data_science": ["Pandas", "Polars", "Scikit-learn", "Time Series"],
+    "ml_ai": ["Neural Networks", "Forecasting", "RAG Systems"],
+    "visualization": ["Power BI", "Tableau", "Streamlit"],
+    "deployment": ["Docker", "Git"],
+    "languages": ["Spanish (native)", "English (intermediate)"]
+}
